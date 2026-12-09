@@ -1,18 +1,9 @@
-# Camera OCR Scanner
+# OCR Scanner
 
-A browser-based scanner that reads numbers and text from the phone or laptop camera. It runs fully on the device with [Tesseract.js](https://tesseract.projectnaptha.com/), so no server or app install is needed.
+A camera scanner that runs in the browser and reads numbers from whatever you point it at. It uses [Tesseract.js](https://tesseract.projectnaptha.com/), so everything happens on your device and nothing is sent to a server.
 
-**Live demo:** https://dev-anik.github.io/OCR/
+You can try it here: https://dev-anik.github.io/OCR/
 
-## Features
-- Live camera preview using the `getUserMedia` API
-- On-device OCR with Tesseract.js
-- Image preprocessing to improve accuracy on digits
-- Tap to focus
-- Debug panel to inspect what the scanner sees
+It opens the camera, cleans up the image a bit to make digits easier to read, and then runs OCR on it. You can tap the screen to focus, and there's a debug panel that shows what the scanner is actually seeing.
 
-## How to run
-Open `index.html` in a browser, or use the live demo. Camera access needs HTTPS or `localhost`.
-
-## Tech stack
-HTML · CSS · JavaScript · Tesseract.js
+To run it yourself, just open `index.html` in a browser. The camera only works over HTTPS or on `localhost`.
